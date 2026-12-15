@@ -1,5 +1,7 @@
 # FreeReflection
 
+> 简体中文简介：让你在 Android P 及以上不受限制地使用反射的库
+
 **FreeReflection** is a library that lets you use reflection without any restriction above Android P (includes Q and R).
 
 ## Usage
